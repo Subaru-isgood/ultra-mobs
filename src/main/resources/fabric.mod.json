@@ -1,0 +1,20 @@
+{
+  "schemaVersion": 1,
+  "id": "ultra_mobs",
+  "version": "${version}",
+  "name": "Ultra Mobs",
+  "description": "Adds the Ultra Zombie and Ultra Creeper.",
+  "authors": ["You"],
+  "license": "MIT",
+  "environment": "*",
+  "entrypoints": {
+    "main": ["com.example.ultramobs.UltraMobs"],
+    "client": ["com.example.ultramobs.client.UltraMobsClient"]
+  },
+  "depends": {
+    "fabricloader": ">=0.19.5",
+    "minecraft": "*",
+    "java": ">=25",
+    "fabric-api": "*"
+  }
+}

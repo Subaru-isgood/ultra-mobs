@@ -1,6 +1,6 @@
 package com.example.ultramobs;
 
-import net.fabricmc.fabric.api.itemgroup.v1.ItemGroupEvents;
+import net.fabricmc.fabric.api.creativetab.v1.CreativeModeTabEvents;
 import net.minecraft.core.Registry;
 import net.minecraft.core.registries.BuiltInRegistries;
 import net.minecraft.core.registries.Registries;
@@ -23,9 +23,9 @@ public class ModItems {
     }
 
     public static void register() {
-        ItemGroupEvents.modifyEntriesEvent(CreativeModeTabs.SPAWN_EGGS).register(entries -> {
-            entries.accept(ULTRA_ZOMBIE_SPAWN_EGG);
-            entries.accept(ULTRA_CREEPER_SPAWN_EGG);
+        CreativeModeTabEvents.modifyOutputEvent(CreativeModeTabs.SPAWN_EGGS).register(output -> {
+            output.accept(ULTRA_ZOMBIE_SPAWN_EGG);
+            output.accept(ULTRA_CREEPER_SPAWN_EGG);
         });
     }
 }
